@@ -91,11 +91,12 @@ Alur kerja mengikuti standar **CRISP-DM** (*Cross-Industry Standard Process for 
 **Catatan evaluasi LLM:** dari 15 saran rekomendasi bisnis yang dihasilkan LLM, rata-rata skor evaluator hanya 2,18 dari skala 3 — menegaskan bahwa AI generatif masih memerlukan pengawasan manusia (*human-in-the-loop*) sebelum rekomendasi diterapkan.
 
 ## 8. Cara Menjalankan
+ 
 Seluruh proses dikerjakan di **Google Colab**, terbagi menjadi 5 notebook yang dijalankan **secara berurutan** sesuai alur CRISP-DM (Data → Preprocessing → Sentimen → Clustering → Rekomendasi). Setiap notebook dapat dibuka langsung melalui tautan berikut:
  
 | Urutan | Notebook | Deskripsi Tahap | Link Google Colab |
 |---|---|---|---|
-| 1 | `01_Data Understanding & Preprocessing Final.ipynb` | Data cleaning & audit awal | [Buka di Colab](https://colab.research.google.com/drive/1QC70raRxCH64MUkiFrsJEm6sfK7MFQfS?usp=sharing) |
+| 1 | `01_Preprocessing_Rajif_Final.ipynb` | Data cleaning & audit awal *(dikerjakan per anggota, 3 versi)* | 1. [Buka di Colab](https://colab.research.google.com/drive/1QC70raRxCH64MUkiFrsJEm6sfK7MFQfS?usp=sharing)<br>2. [Buka di Colab](https://colab.research.google.com/drive/11o1vDAMPja0XiJmn-TSlzWpwDBsw0e1f?usp=sharing)<br>3. [Buka di Colab](https://colab.research.google.com/drive/17m_KF_4HgWtTyuVZ8oX56pIT42dM_9Ze?usp=sharing) |
 | 2 | `02_Merger_dan_Audit_Lintas_Anggota_Final_V2_Sederhana.ipynb` | Penggabungan & audit data lintas anggota kelompok | [Buka di Colab](https://colab.research.google.com/drive/1WOv-hWNu09qthBu2BcCDTN64RRhjOgjU?usp=sharing) |
 | 3 | `03_NLP_Sentiment_Per_Ulasan_Final.ipynb` | Analisis sentimen ulasan (Indo-RoBERTa) | [Buka di Colab](https://colab.research.google.com/drive/1rep2benaiKKUAyR6c3u-wAufcqBUlwaa?usp=sharing) |
 | 4 | `04_Clustering_Data_Driven_Final_V4_Nama_Konsisten.ipynb` | Feature engineering, pemodelan K-Means & evaluasi klaster | [Buka di Colab](https://colab.research.google.com/drive/1Bii3lrZ9KoaoyvFHQ26n4a2UmNL9u1YX?usp=sharing) |
@@ -103,11 +104,10 @@ Seluruh proses dikerjakan di **Google Colab**, terbagi menjadi 5 notebook yang d
  
 **Langkah menjalankan:**
  
-1. Buka notebook sesuai urutan nomor (01 → 05) melalui tautan di atas.
+1. Buka notebook sesuai urutan nomor (01 → 05) melalui tautan di atas. Khusus notebook **01**, terdapat 3 versi karena tahap *scraping*/preprocessing awal dikerjakan terpisah oleh masing-masing anggota kelompok — ketiganya perlu dijalankan, lalu hasilnya digabungkan pada notebook **02** (*Merger dan Audit Lintas Anggota*).
 2. Klik **File > Save a copy in Drive** agar dapat menjalankan dan menyimpan perubahan pada akun Google Drive masing-masing.
 3. Jalankan seluruh cell secara berurutan dari atas ke bawah (**Runtime > Run all**).
 4. Output dari satu notebook (misalnya hasil cleaning pada notebook 01–02, atau hasil sentimen pada notebook 03) menjadi input bagi notebook berikutnya — pastikan file output diunduh/disimpan di Google Drive sesuai path yang digunakan pada notebook selanjutnya.
 5. Hasil akhir (profil klaster, visualisasi, dan rekomendasi bisnis per klaster) dapat dilihat pada bagian akhir notebook `04` dan `05`.
-
 ---
 *README ini disusun berdasarkan laporan penelitian "Segmentasi UMKM Lokal Kota Bandung Berdasarkan Rating, Jumlah Ulasan, dan Sentimen Ulasan Google Maps Menggunakan Algoritma K-Means Clustering".*
